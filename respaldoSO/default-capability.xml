@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<devices>
+    <device>
+      <identification>
+        <model>D6603</model>
+        <marketingname>Xperia Z3</marketingname>
+        <vendor>Sony</vendor>
+        <brand>Xperia</brand>
+        <typeID>PM-0800-BV</typeID>
+        <class>Phone/Android</class>
+      </identification>
+      <storage>
+        <type>CARD</type>
+      </storage>
+      <software>
+        <semcboot>
+          <productnumber>1286-7314</productnumber>
+          <productrevision>S1_Boot_MSM8974AC_LA3.0_M_3</productrevision>
+        </semcboot>
+        <app>
+          <productnumber>1282-2729</productnumber>
+          <productrevision>23.5.A.1.291</productrevision>
+        </app>
+        <filesystem>
+           <productnumber>GLOBAL-LTE</productnumber>
+           <productrevision>23.5.A.1.291</productrevision>
+        </filesystem>
+        <cdf>
+          <productnumber>1288-7827</productnumber>
+          <productrevision>R4D</productrevision>
+        </cdf>
+     </software>
+      <systemserialnumbers>
+         <IMEI>NULL</IMEI>
+         <EIMEI>obdPZgNwsekSuG0+dQ5Ibw==
+</EIMEI>
+      </systemserialnumbers>
+    <securitystate>HWC_ShinanoR2_Com_001</securitystate>
+    </device>
+</devices>

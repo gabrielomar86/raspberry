@@ -1,0 +1,45 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Certificates and private keys
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+
+# Python build output
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+*.o
+*.so
+
+# Raspberry Pi firmware / kernel binaries
+*.img
+*.elf
+*.dtb
+*.dtbo
+*.bin
+fixup*.dat
+.firmware_revision
+
+# SD card leftovers
+System Volume Information/
+LOST.DIR/
+Android/
+.HhTjqSRo6dybqDAV2ImUSREmnZU=/
+
+# nano autosaves and archives
+*.save
+*.save.*
+*.zip
+
+# Photos taken by the alarm camera
+pybluez/examples/simple/*.jpg
